@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front Man Archive - Patient #001</title>
+    <!-- Importing clinical monospace and elegant serif fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PHASE 1: THE ILLUSION -->
+    <div id="clinical-ui" class="clinical-ui">
+        <header class="db-header">
+            <div class="db-logo">SQUID_ARCHIVE_SYS_v2.4</div>
+            <div class="db-status text-red">RECORD CLOSED</div>
+        </header>
+        
+        <main class="patient-record">
+            <div class="record-wrapper">
+                <div class="profile-section">
+                    <div class="mugshot">
+                        <svg viewBox="0 0 100 100" width="100%" height="100%">
+                            <rect width="100" height="100" fill="#e0e5ec"/>
+                            <!-- Abstract clinical body shape -->
+                            <circle cx="50" cy="35" r="18" fill="#a0abbc"/>
+                            <path d="M20 100 Q50 60 80 100 Z" fill="#a0abbc"/>
+                        </svg>
+                        <div class="stamp-eliminated">ELIMINATED</div>
+                    </div>
+                    <div class="id-number">001</div>
+                </div>
+                
+                <div class="details-section">
+                    <h2>Subject: OH IL-NAM</h2>
+                    <table class="clinical-data">
+                        <tr><th>Status</th><td class="text-red font-bold">DECEASED / ELIMINATED</td></tr>
+                        <tr><th>Age</th><td>77</td></tr>
+                        <tr><th>Condition</th><td>Glioblastoma (Brain Tumor) - Terminal</td></tr>
+                        <tr><th>Time of Death</th><td>23:55, December 24</td></tr>
+                        <tr><th>Game History</th><td>Tug of War, Marbles (Eliminated)</td></tr>
+                    </table>
+
+                    <!-- THE TRIGGER: Hidden Override Slider -->
+                    <div class="medical-slider-container">
+                        <label for="vital-slider">Neural Imprint Scan - Frequency Override</label>
+                        <input type="range" min="0" max="100" value="0" class="override-slider" id="vital-slider">
+                        <div class="slider-value" id="slider-val">0.0 Hz</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- PHASE 3: THE REVEAL BURNING TRANSITION -->
+    <div class="fire-wrapper">
+        <div id="burn-layer" class="burn-layer hidden"></div>
+    </div>
+
+    <!-- PHASE 3: THE VIP REVEAL -->
+    <div id="vip-ui" class="vip-ui hidden">
+        <div class="ambient-glow"></div>
+        <div class="falling-ash"></div>
+        
+        <div class="vip-centerpiece">
+            <!-- Golden VIP Owl Mask SVG constructed by AI -->
+            <div class="owl-mask">
+                <svg viewBox="0 0 200 200" width="250" height="250" class="golden-owl">
+                    <defs>
+                        <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#fff5b8" />
+                            <stop offset="30%" stop-color="#ffd500" />
+                            <stop offset="70%" stop-color="#b8860b" />
+                            <stop offset="100%" stop-color="#6e4f00" />
+                        </linearGradient>
+                        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="8" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                        </filter>
+                    </defs>
+                    <g filter="url(#glow)">
+                        <!-- Outer Shape / Exoskeleton -->
+                        <path d="M 40 40 Q 100 -10 160 40 L 180 80 Q 190 140 100 180 Q 10 140 20 80 Z" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linejoin="round"/>
+                        <!-- Eyebrows / Accents -->
+                        <path d="M 20 40 L 80 80 M 180 40 L 120 80" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+                        <!-- Goggles / Eyes -->
+                        <circle cx="70" cy="90" r="16" fill="rgba(0,0,0,0.8)" stroke="url(#gold)" stroke-width="4"/>
+                        <circle cx="130" cy="90" r="16" fill="rgba(0,0,0,0.8)" stroke="url(#gold)" stroke-width="4"/>
+                        <circle cx="70" cy="90" r="4" fill="#ffd500"/>
+                        <circle cx="130" cy="90" r="4" fill="#ffd500"/>
+                        <!-- Beak Structure -->
+                        <path d="M 90 115 L 110 115 L 100 145 Z" fill="url(#gold)"/>
+                        <!-- Lower Feather Details -->
+                        <path d="M 40 120 Q 70 140 100 180 Q 130 140 160 120" fill="none" stroke="url(#gold)" stroke-width="3"/>
+                    </g>
+                </svg>
+            </div>
+            
+            <h1 class="vip-title">THE HOST</h1>
+            
+            <div class="quote-container">
+                <p class="chilling-quote">
+                    "Do you know what someone with no money has in common with someone with too much money? <br><br><span class="highlight">Living is no fun for them.</span>"
+                </p>
+                <div class="signature">— Oh Il-nam, Player 001</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
